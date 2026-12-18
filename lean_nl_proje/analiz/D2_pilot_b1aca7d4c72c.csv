@@ -1,0 +1,11 @@
+N_model,kaynak_1,kaynak_2,karsilastirma,n,fazlalik_orani,fazlalik_orani_alt,fazlalik_orani_ust,fazlalik_orani_tanimsiz
+reprover,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.4255240746276576,1.0199084374469694,2.052141565881253,0.0
+reprover,uretim_A,uretim_B,mathlib_informal,500,6.694858059066966,2.3839710732205437,15.089064792819089,0.0
+minilm,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.7463331884673456,1.6323432853860311,1.878803741492261,0.0
+minilm,uretim_A,uretim_B,mathlib_informal,500,1.0865345163572435,1.046603884652848,1.1354787036854455,0.0
+bge,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.7824157085713552,1.6583043033465195,1.9253549430117216,0.0
+bge,uretim_A,uretim_B,mathlib_informal,500,1.2750895224449132,1.2149899964850828,1.3443775581105604,0.0
+qwen3emb,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.6179957598089432,1.5372661556824456,1.7085192182223925,0.0
+qwen3emb,uretim_A,uretim_B,mathlib_informal,500,1.12984423459608,1.1029594572667836,1.15849110811017,0.0
+jina_kod,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.5515187635987908,1.4679933236471092,1.6451495219139223,0.0
+jina_kod,uretim_A,uretim_B,mathlib_informal,500,1.0941176386324671,1.0687223460753217,1.1208165998165063,0.0

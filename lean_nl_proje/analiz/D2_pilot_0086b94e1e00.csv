@@ -1,0 +1,6 @@
+N_model,kaynak_1,kaynak_2,karsilastirma,n,fazlalik_orani,fazlalik_orani_alt,fazlalik_orani_ust,fazlalik_orani_tanimsiz
+reprover,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.4281884610145967,1.0240469250761546,2.0611670654586476,0.0
+minilm,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.7465888519249462,1.632617280026485,1.878775079041815,0.0
+bge,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.7825783039732608,1.6585740659577517,1.9255519519733089,0.0
+qwen3emb,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.6180385124138503,1.537346603726869,1.708987030437425,0.0
+jina_kod,mathlib_informal,math2vec_yeniden_ifade,docstring,264,1.5518769405246966,1.4687310747854947,1.644969527285141,0.0

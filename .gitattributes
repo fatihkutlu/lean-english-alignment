@@ -1,0 +1,2 @@
+# keep every file byte-identical (the analysis plan is checked against its SHA-256 hash)
+* -text

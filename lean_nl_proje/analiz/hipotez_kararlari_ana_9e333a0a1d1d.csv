@@ -1,0 +1,11 @@
+hipotez,olcut,cift,kestirim,alt,ust,karar
+H1a,"A_N(1) − A_F(1) < 0 (aynı kodlayıcı, ana)",5,0.04805615859031853,0.03946705359413746,0.056570352854648696,desteklenmedi: aralık eşiğin öbür yanında
+H1b,CKA* − ham CKA > 0 (ana),25,0.23027584857116995,0.2248217045840007,0.2356606598509007,destekleniyor
+H2a,Ω oranı > 0 (mathlib_informal ~ Math2Vec),5,0.19301861728125708,0.10301400540835526,0.38568629387240205,destekleniyor
+H2b,Kazanç: farklı aile − aynı aile > 0,5,0.023200437398941974,-0.03420295931774612,0.06505694380757651,desteklenmedi: aralık eşiği içeriyor
+H3a,Çapraz türeme sızıntısı > 0 (ana),25,0.0093430995525169,0.008614514498237831,0.010089070414542007,destekleniyor
+H3b,"LLM − insan, düzeltilmiş ölçek > 0 (insan)",20,0.3120945991394172,0.3011960753129801,0.3223379324194414,destekleniyor
+H4a,"Δ_terim / CKA* > 0,5 (ana)",25,0.5422021889803073,0.5230164962050431,0.5603681221041235,destekleniyor
+H4b,Δ_terim − Δ_niceleyici > 0 (ana),25,0.3621660474434977,0.34880541621613886,0.37607002861395084,destekleniyor
+H4c,Δ_terim − Δ_hipotez > 0 (ana),25,0.3581410309046133,0.34482008822580307,0.37210779157929774,destekleniyor
+H5,Yapısal pay: uzman − genel biçimsel kodlayıcı > 0 (ana),9,-0.060217793322885085,-0.07469250584176834,-0.048657597966572555,desteklenmedi: aralık eşiğin öbür yanında
