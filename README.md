@@ -2,7 +2,9 @@
 
 Code, locked analysis plan, data and complete outputs for the paper
 
-> Fatih Kutlu. *What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis.* 2026.
+> Fatih Kutlu. *What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis.* arXiv:2612.31683, 2026.
+
+Paper: [arXiv:2612.31683](https://arxiv.org/abs/2612.31683) · Archive of this repository: [doi:10.5281/zenodo.25398738](https://doi.org/10.5281/zenodo.25398738)
 
 The study measures how closely Lean 4 statements from mathlib and their English descriptions agree on which theorems are similar. Alignment is measured with linear centered kernel alignment corrected for reliability estimated from multiple observations (CKA\*). Derivation leakage is measured with a controlled translation design, and the content to which alignment is sensitive is examined with interventions applied to the Lean statements and checked in Lean (renaming, alias substitution for constants, hypothesis reordering, conclusion negation, quantifier change, relation change and hypothesis dropping). The study uses 8,000 mathlib theorems, five frozen encoders on both sides (25 encoder pairs) and an analysis plan locked before the main analysis.
 
@@ -86,8 +88,13 @@ Please cite the paper; machine-readable metadata is given in `CITATION.cff`.
 
 ```bibtex
 @misc{kutlu2026formal,
-  title  = {What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis},
-  author = {Kutlu, Fatih},
-  year   = {2026}
+  title         = {What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis},
+  author        = {Kutlu, Fatih},
+  year          = {2026},
+  eprint        = {2612.31683},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2612.31683},
+  url           = {https://arxiv.org/abs/2612.31683}
 }
 ```

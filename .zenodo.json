@@ -1,7 +1,7 @@
 {
   "title": "What Formal and Natural-Language Representations of Mathematics Share: Code, locked analysis plan, data and results",
   "upload_type": "software",
-  "description": "<p>Code, locked analysis plan, data and complete outputs for the paper <em>What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis</em> (Fatih Kutlu, 2026).</p><p>The study measures the representational alignment between Lean 4 statements from mathlib and their English descriptions with reliability-corrected linear CKA, measures derivation leakage with a controlled translation design, and examines the content to which alignment is sensitive with interventions applied to the Lean statements and checked in Lean. The release contains the project notebook with the outputs of the reported run, the locked analysis plan and its hashes, the theorem samples, the Lean pipeline outputs, the controlled translations with raw model responses, the fidelity audits, every text input, all analysis outputs with bootstrap draws, and scripts that verify the lock and reproduce the tables and figures.</p>",
+  "description": "<p>Code, locked analysis plan, data and complete outputs for the paper <em>What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis</em> (Fatih Kutlu, 2026; arXiv:2612.31683).</p><p>The study measures the representational alignment between Lean 4 statements from mathlib and their English descriptions with reliability-corrected linear CKA, measures derivation leakage with a controlled translation design, and examines the content to which alignment is sensitive with interventions applied to the Lean statements and checked in Lean. The release contains the project notebook with the outputs of the reported run, the locked analysis plan and its hashes, the theorem samples, the Lean pipeline outputs, the controlled translations with raw model responses, the fidelity audits, every text input, all analysis outputs with bootstrap draws, and scripts that verify the lock and reproduce the tables and figures.</p>",
   "creators": [
     {
       "name": "Kutlu, Fatih",
@@ -18,5 +18,11 @@
     "reliability correction",
     "centered kernel alignment"
   ],
-  "access_right": "open"
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2612.31683",
+      "relation": "isSupplementTo"
+    }
+  ]
 }
